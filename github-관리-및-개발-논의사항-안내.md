@@ -20,7 +20,7 @@ Ex) #9 feat : Todo A
 - 하나의 커밋 메시지에 관련 없는 파일까지 함께 커밋하지 말 것
 
 ## Commit Convention
-|Type|내용|
+|Type|content|
 |---|---|
 |docs|문서 작업|
 |feat|기능 구현|
