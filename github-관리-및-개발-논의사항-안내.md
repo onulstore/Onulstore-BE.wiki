@@ -1,14 +1,14 @@
-## Git Branch-workflow
+## 1️⃣Git Branch-workflow
 - 팀장이 대표로 repo 생성 후 팀원이 해당 레포 clone하기
 - 각자 branch 생성하여 checkout 한 뒤 작업
 - 작업 중간 중간 develop merge
 - 중간에 한 번씩 master merge
 
-## Branch Strategy
+## 2️⃣Branch Strategy
 - 기능/작업별로 브랜치 생성
 - Ex) `feat-swagger`
 
-## Commit 작성 규칙
+## 3️⃣Commit 작성 규칙
  ```
 #이슈번호 type : 메시지
 - 내용
@@ -19,7 +19,7 @@ Ex) #9 feat : Todo A
 - 마침표 사용금지
 - 하나의 커밋 메시지에 관련 없는 파일까지 함께 커밋하지 말 것
 
-## Commit Convention
+## 4️⃣Commit Convention
 |Type|content|
 |---|---|
 |docs|문서 작업|
