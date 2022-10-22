@@ -1,8 +1,8 @@
 ## 1️⃣Git Branch-workflow
 - 팀장이 대표로 repo 생성 후 팀원이 해당 레포 clone하기
-- 각자 branch 생성하여 checkout 한 뒤 작업
-- 작업 중간 중간 develop merge
-- 중간에 한 번씩 master merge
+- 기능구현 별 branch 생성하여 checkout 한 뒤 작업
+- 작업 완료 시 develop merge
+- 배포 가능 수준에 도달하면 master merge
 
 ## 2️⃣Branch Strategy
 - 기능/작업별로 브랜치 생성
